@@ -1,0 +1,14 @@
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\bin\Debug\net9.0-windows\ktshkaForms.exe
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\bin\Debug\net9.0-windows\ktshkaForms.deps.json
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\bin\Debug\net9.0-windows\ktshkaForms.runtimeconfig.json
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\bin\Debug\net9.0-windows\ktshkaForms.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\bin\Debug\net9.0-windows\ktshkaForms.pdb
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.GeneratedMSBuildEditorConfig.editorconfig
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.AssemblyInfoInputs.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.AssemblyInfo.cs
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.csproj.CoreCompileInputs.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\refint\ktshkaForms.dll
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.pdb
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ktshkaForms.genruntimeconfig.cache
+\\PC-MAIN\ws-students\s.antonov\Desktop\AntonovSV\оопC#\ktshkaForms\obj\Debug\net9.0-windows\ref\ktshkaForms.dll
